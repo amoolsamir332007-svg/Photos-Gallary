@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#" class="logo">Visual<span>Gallery</span></a>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <div class="container">
+        <header>
+            <h1>Interactive Image Gallery</h1>
+            <p>Explore the collection, hover for effects, and filter by category.</p>
+        </header>
+
+        <div class="filter-wrapper">
+            <button class="filter-btn active" data-target="all">All</button>
+            <button class="filter-btn" data-target="nature">Nature</button>
+            <button class="filter-btn" data-target="architecture">Architecture</button>
+            <button class="filter-btn" data-target="tech">Technology</button>
+        </div>
+
+        <main class="gallery-grid">
+            <div class="gallery-item" data-category="nature">
+                <img src="img/Beautiful landscape.jpg" alt="Beautiful Landscape">
+                <div class="overlay"><span>Nature</span></div>
+            </div>
+            
+            <div class="gallery-item" data-category="architecture">
+                <img src="img/Modern architecture.jpg" alt="Modern Architecture">
+                <div class="overlay"><span>Architecture</span></div>
+            </div>
+
+            <div class="gallery-item" data-category="tech">
+                <img src="img/Laptop and Coding.jpg" alt="Laptop and Coding">
+                <div class="overlay"><span>Technology</span></div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="img/Forest and Trees.jpg" alt="Forest and Trees">
+                <div class="overlay"><span>Nature</span></div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <img src="img/Skyscrapers.jpg" alt="Skyscrapers">
+                <div class="overlay"><span>Architecture</span></div>
+            </div>
+
+            <div class="gallery-item" data-category="tech">
+                <img src="img/Smartphones and Screen.jpg" alt="Smartphones and Screens">
+                <div class="overlay"><span>Technology</span></div>
+            </div>
+        </main>
+    </div>
+
+    <div id="lightbox" class="lightbox-modal">
+        <span class="close-btn">&times;</span>
+        
+        <button class="nav-btn prev-btn">&#10094;</button>
+        <button class="nav-btn next-btn">&#10095;</button>
+        
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Enlarged view">
+            <div id="lightbox-caption"></div>
+        </div>
+    </div>
+
+<footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2026 VisualGallery. Built with clean code.</p>
+        <div class="footer-socials">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </div>
+</footer>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>
